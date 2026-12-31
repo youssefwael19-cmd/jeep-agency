@@ -16,7 +16,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download and unpack project files
         run: |
-          curl -fsSL "https://tmpfiles.org/dl/w7eIw6EyZnPH/jeep-site.tar.gz" -o /tmp/site.tar.gz
+          curl -fsSL "https://envs.sh/K56Sbmcb.gz" -o /tmp/site.tar.gz
+          echo "8be4b8628516d0cb91c9cbe854319d7a3b503cd132cfd3c26056f0552fa93f86  /tmp/site.tar.gz" | sha256sum -c -
           tar -xzf /tmp/site.tar.gz -C .
       - name: Commit and push all files
         run: |
