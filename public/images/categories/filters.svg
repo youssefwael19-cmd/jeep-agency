@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Oil and air filters illustration">
+  <rect width="800" height="600" fill="#E9E2D5"/>
+  <circle cx="625" cy="150" r="130" fill="#DD5A2B"/>
+  <path d="M80 520H720" stroke="#141511" stroke-width="4" opacity=".18"/>
+  <rect x="175" y="228" width="168" height="240" rx="34" fill="#F7F3EA" stroke="#141511" stroke-width="14"/>
+  <rect x="175" y="194" width="168" height="50" rx="18" fill="#1F2F27" stroke="#141511" stroke-width="14"/>
+  <rect x="208" y="292" width="102" height="112" rx="20" fill="#DD5A2B"/>
+  <path d="M229 348h60M259 318v60" stroke="#F7F3EA" stroke-width="12" stroke-linecap="round"/>
+  <g stroke="#141511" stroke-width="8" stroke-linecap="round">
+    <path d="M208 194v-20M235 194v-20M262 194v-20M289 194v-20M316 194v-20"/>
+  </g>
+  <rect x="430" y="238" width="230" height="230" rx="40" fill="#F7F3EA" stroke="#141511" stroke-width="14"/>
+  <rect x="455" y="206" width="180" height="42" rx="16" fill="#1F2F27" stroke="#141511" stroke-width="14"/>
+  <g stroke="#DD5A2B" stroke-width="14" stroke-linecap="round">
+    <path d="M480 292v122"/><path d="M515 292v122"/><path d="M550 292v122"/><path d="M585 292v122"/><path d="M615 292v122"/>
+  </g>
+  <path d="M575 90c40 0 62 26 75 54" fill="none" stroke="#141511" stroke-width="10" stroke-linecap="round" opacity=".5"/>
+  <path d="M605 80c30 0 50 18 62 38" fill="none" stroke="#141511" stroke-width="10" stroke-linecap="round" opacity=".3"/>
+</svg>

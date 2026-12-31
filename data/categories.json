@@ -1,0 +1,101 @@
+[
+  {
+    "id": "engine",
+    "name": { "en": "Engine", "ar": "المحرك" },
+    "image": "/images/categories/engine.svg",
+    "blurb": {
+      "en": "Pumps, seals, mounts, cooling parts and more for your engine.",
+      "ar": "طرمبات، أويل سيل، كراسي، تبريد، وكل حاجة بتخص المحرك."
+    }
+  },
+  {
+    "id": "transmission",
+    "name": { "en": "Transmission", "ar": "ناقل الحركة" },
+    "image": "/images/categories/transmission.svg",
+    "blurb": {
+      "en": "Gearbox filters, clutch kits and transfer case parts.",
+      "ar": "فلاتر فتيس، أطقم دبرياج، وقطع عصاية الدبل."
+    }
+  },
+  {
+    "id": "brakes",
+    "name": { "en": "Brakes", "ar": "الفرامل" },
+    "image": "/images/categories/brakes.svg",
+    "blurb": {
+      "en": "Pads, discs, calipers and brake service parts.",
+      "ar": "تيل، هوبات، كاليبرات، وقطع صيانة الفرامل."
+    }
+  },
+  {
+    "id": "suspension",
+    "name": { "en": "Suspension", "ar": "العفشة" },
+    "image": "/images/categories/suspension.svg",
+    "blurb": {
+      "en": "Shocks, springs, arms and steering parts.",
+      "ar": "مساعدين، سوست، مقصات، وقطع الباور."
+    }
+  },
+  {
+    "id": "filters",
+    "name": { "en": "Filters", "ar": "الفلاتر" },
+    "image": "/images/categories/filters.svg",
+    "blurb": {
+      "en": "Oil, air, fuel and cabin filters for every service.",
+      "ar": "فلاتر زيت وهوا وبنزين وتكييف لكل صيانة."
+    }
+  },
+  {
+    "id": "body",
+    "name": { "en": "Body parts", "ar": "بودي السيارة" },
+    "image": "/images/categories/body.svg",
+    "blurb": {
+      "en": "Grilles, bumpers, mirrors, hoods and exterior trim.",
+      "ar": "شبكة، أكصدامات، مرايات، كبوت، وكماليات خارجية."
+    }
+  },
+  {
+    "id": "lights",
+    "name": { "en": "Lights", "ar": "الإضاءة" },
+    "image": "/images/categories/lights.svg",
+    "blurb": {
+      "en": "Headlights, tail lights, fog lamps and bulbs.",
+      "ar": "كشافات أمامية وخلفية وشبورة ولمبات."
+    }
+  },
+  {
+    "id": "electrical",
+    "name": { "en": "Electrical", "ar": "الكهرباء" },
+    "image": "/images/categories/electrical.svg",
+    "blurb": {
+      "en": "Batteries, alternators, starters, sensors and wiring.",
+      "ar": "بطاريات، دينامو، مارش، حساسات، وضفاير."
+    }
+  },
+  {
+    "id": "interior",
+    "name": { "en": "Interior", "ar": "الصالون" },
+    "image": "/images/categories/interior.svg",
+    "blurb": {
+      "en": "Seat covers, mats, trim and cabin accessories.",
+      "ar": "كساوي مقاعد، دواسات، إكسسوارات، وفرش داخلي."
+    }
+  },
+  {
+    "id": "accessories",
+    "name": { "en": "Accessories", "ar": "الإكسسوارات" },
+    "image": "/images/categories/accessories.svg",
+    "blurb": {
+      "en": "Roof racks, side steps, mud flaps and off-road gear.",
+      "ar": "حمالات سقف، عتب، تلبيسات، ومستلزمات الأوف رود."
+    }
+  },
+  {
+    "id": "oils",
+    "name": { "en": "Oils & fluids", "ar": "الزيوت والسوائل" },
+    "image": "/images/categories/oils.svg",
+    "blurb": {
+      "en": "Engine oil, coolant, brake fluid and service fluids.",
+      "ar": "زيت موتور، مياه تبريد، سائل فرامل، وسوائل الصيانة."
+    }
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "brand": {
+    "en": "Jeep Agency",
+    "ar": "جيب إيجنسي"
+  },
+  "whatsapp": "201000000000",
+  "whatsappIsPlaceholder": true,
+  "phoneDisplay": "+20 100 000 0000",
+  "address": {
+    "en": "Egypt — full address to be added soon",
+    "ar": "مصر — العنوان التفصيلي يُضاف قريبًا"
+  },
+  "hours": {
+    "en": "Message us on WhatsApp for today's hours",
+    "ar": "راسلنا على واتساب لمعرفة مواعيد العمل"
+  },
+  "mapUrl": "",
+  "email": "",
+  "instagram": "",
+  "catalogueIsDemo": true,
+  "deliveryNote": {
+    "en": "Delivery across Egypt. Cost and time are confirmed on WhatsApp.",
+    "ar": "توصيل لكل محافظات مصر. التكلفة والمدة بنأكدها معاك على واتساب."
+  },
+  "fitmentNote": {
+    "en": "Send your VIN or car details and we will confirm the exact part before you order.",
+    "ar": "ابعتلنا رقم الشاسيه أو بيانات العربية وهنأكدلك القطعة المناسبة قبل الطلب."
+  },
+  "seo": {
+    "title": {
+      "en": "Jeep Agency — Every part for every Jeep, 2006 to today",
+      "ar": "جيب إيجنسي — قطع غيار جيب من 2006 لحد النهارده"
+    },
+    "description": {
+      "en": "Genuine and OEM Jeep spare parts in Egypt for Wrangler, Grand Cherokee, Cherokee, Compass and more. Search by part, model and year. Ask on WhatsApp.",
+      "ar": "قطع غيار جيب أصلية و OEM في مصر للرانجلر والجراند شيروكي والشيروكي والكومباس وغيرها. ابحث بالقطعة أو الموديل أو السنة. اسأل على واتساب."
+    }
+  }
+}

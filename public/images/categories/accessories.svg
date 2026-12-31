@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Roof rack and accessories illustration">
+  <rect width="800" height="600" fill="#E9E2D5"/>
+  <circle cx="400" cy="260" r="200" fill="#DD5A2B"/>
+  <path d="M112 498c8-92 84-138 188-138h200c104 0 180 46 188 138z" fill="#1F2F27" stroke="#141511" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M330 378h140l14 68H316z" fill="#F7F3EA" stroke="#141511" stroke-width="12" stroke-linejoin="round"/>
+  <g fill="none" stroke="#141511" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="188" y="186" width="424" height="112" rx="34" fill="#F7F3EA"/>
+    <path d="M200 240h400"/><path d="M270 186v112M370 186v112M470 186v112M570 186v112"/>
+    <path d="M250 298v42M550 298v42"/>
+  </g>
+  <rect x="290" y="96" width="210" height="92" rx="26" fill="#F7F3EA" stroke="#141511" stroke-width="14"/>
+  <path d="M330 96v92M366 96v92M402 96v92M438 96v92M474 96v92" stroke="#1F2F27" stroke-width="10"/>
+  <rect x="290" y="66" width="210" height="36" rx="16" fill="#DD5A2B" stroke="#141511" stroke-width="12"/>
+</svg>

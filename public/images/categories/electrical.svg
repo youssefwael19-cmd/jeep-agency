@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Car battery and electrics illustration">
+  <rect width="800" height="600" fill="#E9E2D5"/>
+  <circle cx="640" cy="140" r="140" fill="#DD5A2B"/>
+  <path d="M80 505H720" stroke="#141511" stroke-width="4" opacity=".18"/>
+  <path d="M220 190c-55-8-80-50-60-98" fill="none" stroke="#141511" stroke-width="16" stroke-linecap="round"/>
+  <path d="M560 190c55-8 80-50 60-98" fill="none" stroke="#DD5A2B" stroke-width="16" stroke-linecap="round"/>
+  <rect x="168" y="202" width="464" height="270" rx="38" fill="#1F2F27" stroke="#141511" stroke-width="16"/>
+  <rect x="232" y="152" width="76" height="74" rx="18" fill="#DD5A2B" stroke="#141511" stroke-width="14"/>
+  <rect x="492" y="152" width="76" height="74" rx="18" fill="#F7F3EA" stroke="#141511" stroke-width="14"/>
+  <g stroke="#F7F3EA" stroke-width="12" stroke-linecap="round">
+    <path d="M100 180h46M123 157v46"/>
+  </g>
+  <path d="M622 150h56M650 122v56" stroke="#F7F3EA" stroke-width="6" opacity="0"/>
+  <path d="M624 180h54" stroke="#141511" stroke-width="12" stroke-linecap="round"/>
+  <path d="M440 228l-88 104h70l-42 108 132-140h-76l42-72z" fill="#DD5A2B" stroke="#141511" stroke-width="12" stroke-linejoin="round"/>
+  <rect x="212" y="244" width="76" height="190" rx="24" fill="#F7F3EA" opacity=".14"/>
+  <circle cx="220" cy="446" r="10" fill="#F7F3EA"/><circle cx="580" cy="446" r="10" fill="#F7F3EA"/>
+</svg>

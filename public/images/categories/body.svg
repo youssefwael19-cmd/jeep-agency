@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Jeep grille and body illustration">
+  <rect width="800" height="600" fill="#E9E2D5"/>
+  <circle cx="400" cy="255" r="210" fill="#DD5A2B" opacity=".9"/>
+  <circle cx="150" cy="285" r="66" fill="#F7F3EA" stroke="#141511" stroke-width="14"/>
+  <circle cx="150" cy="285" r="24" fill="#DD5A2B" stroke="#141511" stroke-width="10"/>
+  <circle cx="650" cy="285" r="66" fill="#F7F3EA" stroke="#141511" stroke-width="14"/>
+  <circle cx="650" cy="285" r="24" fill="#DD5A2B" stroke="#141511" stroke-width="10"/>
+  <rect x="252" y="148" width="296" height="278" rx="46" fill="#1F2F27" stroke="#141511" stroke-width="16"/>
+  <g fill="#E9E2D5" stroke="#141511" stroke-width="10">
+    <rect x="280" y="180" width="24" height="214" rx="12"/>
+    <rect x="317" y="180" width="24" height="214" rx="12"/>
+    <rect x="354" y="180" width="24" height="214" rx="12"/>
+    <rect x="388" y="180" width="24" height="214" rx="12"/>
+    <rect x="422" y="180" width="24" height="214" rx="12"/>
+    <rect x="459" y="180" width="24" height="214" rx="12"/>
+    <rect x="496" y="180" width="24" height="214" rx="12"/>
+  </g>
+  <rect x="130" y="442" width="540" height="58" rx="28" fill="#141511"/>
+  <rect x="228" y="424" width="30" height="42" rx="12" fill="#DD5A2B"/>
+  <rect x="542" y="424" width="30" height="42" rx="12" fill="#DD5A2B"/>
+</svg>

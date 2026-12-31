@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Headlight illustration">
+  <rect width="800" height="600" fill="#E9E2D5"/>
+  <circle cx="120" cy="120" r="110" fill="#1F2F27"/>
+  <g stroke="#DD5A2B" stroke-width="18" stroke-linecap="round">
+    <path d="M400 70V22"/><path d="M495 94l28-42"/><path d="M575 160l44-26"/><path d="M622 250h54"/>
+  </g>
+  <circle cx="385" cy="310" r="170" fill="#141511"/>
+  <circle cx="385" cy="310" r="150" fill="#F7F3EA" stroke="#141511" stroke-width="14"/>
+  <circle cx="385" cy="310" r="106" fill="none" stroke="#141511" stroke-width="10"/>
+  <circle cx="385" cy="310" r="64" fill="#DD5A2B" stroke="#141511" stroke-width="10"/>
+  <path d="M342 288c18-26 50-36 78-22" fill="none" stroke="#F7F3EA" stroke-width="14" stroke-linecap="round"/>
+  <path d="M262 460h246l34 54H228z" fill="#1F2F27" stroke="#141511" stroke-width="14" stroke-linejoin="round"/>
+  <circle cx="286" cy="486" r="9" fill="#F7F3EA"/><circle cx="485" cy="486" r="9" fill="#F7F3EA"/>
+</svg>

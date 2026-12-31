@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Jeep interior seat illustration">
+  <rect width="800" height="600" fill="#E9E2D5"/>
+  <circle cx="625" cy="160" r="140" fill="#DD5A2B"/>
+  <path d="M90 510H710" stroke="#141511" stroke-width="4" opacity=".18"/>
+  <rect x="285" y="62" width="112" height="74" rx="28" fill="#DD5A2B" stroke="#141511" stroke-width="14"/>
+  <rect x="262" y="128" width="158" height="268" rx="62" fill="#1F2F27" stroke="#141511" stroke-width="14"/>
+  <g stroke="#F7F3EA" stroke-width="8" stroke-linecap="round" opacity=".45">
+    <path d="M300 186h82"/><path d="M300 222h82"/><path d="M300 258h82"/><path d="M300 294h82"/><path d="M300 330h82"/>
+  </g>
+  <rect x="304" y="352" width="342" height="112" rx="52" fill="#1F2F27" stroke="#141511" stroke-width="14"/>
+  <path d="M378 388h174" stroke="#F7F3EA" stroke-width="8" stroke-linecap="round" opacity=".45"/>
+  <path d="M400 464v42h210" fill="none" stroke="#141511" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="646" cy="330" r="72" fill="none" stroke="#141511" stroke-width="18"/>
+  <circle cx="646" cy="330" r="24" fill="#DD5A2B" stroke="#141511" stroke-width="10"/>
+  <path d="M646 258v48M592 366l34-24M700 366l-34-24" stroke="#141511" stroke-width="14" stroke-linecap="round"/>
+</svg>

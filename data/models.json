@@ -1,0 +1,102 @@
+[
+  {
+    "id": "wrangler",
+    "name": { "en": "Wrangler", "ar": "رانجلر" },
+    "years": { "from": 2006, "to": null },
+    "onRequest": false,
+    "blurb": {
+      "en": "The icon. Two-door and four-door, from the JK to today's JL.",
+      "ar": "الأيقونة. بابين وأربع أبواب، من الـ JK لحد الـ JL."
+    }
+  },
+  {
+    "id": "grand-cherokee",
+    "name": { "en": "Grand Cherokee", "ar": "جراند شيروكي" },
+    "years": { "from": 2006, "to": null },
+    "onRequest": false,
+    "blurb": {
+      "en": "From the WK to the WL. Parts for the everyday luxury off-roader.",
+      "ar": "من الـ WK للـ WL. قطع غيار لعربية الديلي اللي بتحب تطلع بره الأسفلت."
+    }
+  },
+  {
+    "id": "cherokee",
+    "name": { "en": "Cherokee", "ar": "شيروكي" },
+    "years": { "from": 2006, "to": null },
+    "onRequest": false,
+    "blurb": {
+      "en": "KK and KL generations, and older models on request.",
+      "ar": "أجيال KK و KL، والموديلات الأقدم بالطلب."
+    }
+  },
+  {
+    "id": "compass",
+    "name": { "en": "Compass", "ar": "كومباس" },
+    "years": { "from": 2007, "to": null },
+    "onRequest": false,
+    "blurb": {
+      "en": "Every generation, from the first MK to today's model.",
+      "ar": "كل الأجيال، من أول MK لحد موديل النهارده."
+    }
+  },
+  {
+    "id": "renegade",
+    "name": { "en": "Renegade", "ar": "رينيجيد" },
+    "years": { "from": 2015, "to": null },
+    "onRequest": false,
+    "blurb": {
+      "en": "Compact, capable, and covered from 2015 onward.",
+      "ar": "صغيرة، عملية، وقطعها متاحة من 2015 لحد دلوقتي."
+    }
+  },
+  {
+    "id": "gladiator",
+    "name": { "en": "Gladiator", "ar": "جلادياتور" },
+    "years": { "from": 2020, "to": null },
+    "onRequest": false,
+    "blurb": {
+      "en": "The pickup with Wrangler DNA, from 2020 to today.",
+      "ar": "البيك أب اللي شايل روح الرانجلر، من 2020 لحد النهارده."
+    }
+  },
+  {
+    "id": "commander",
+    "name": { "en": "Commander", "ar": "كوماندر" },
+    "years": { "from": 2006, "to": 2010 },
+    "onRequest": false,
+    "blurb": {
+      "en": "The seven-seat SUV from the XK generation, 2006 to 2010.",
+      "ar": "الاس يو في السبعة راكب من جيل XK، موديلات 2006 لـ 2010."
+    }
+  },
+  {
+    "id": "liberty",
+    "name": { "en": "Liberty", "ar": "ليبرتي" },
+    "years": { "from": 2006, "to": 2012 },
+    "onRequest": false,
+    "blurb": {
+      "en": "KJ and KK models, 2006 to 2012.",
+      "ar": "موديلات KJ و KK، من 2006 لـ 2012."
+    }
+  },
+  {
+    "id": "patriot",
+    "name": { "en": "Patriot", "ar": "باتريوت" },
+    "years": { "from": 2007, "to": 2017 },
+    "onRequest": false,
+    "blurb": {
+      "en": "The compact SUV from 2007 to 2017.",
+      "ar": "الاس يو في الصغيرة، موديلات 2007 لـ 2017."
+    }
+  },
+  {
+    "id": "dodge-ram",
+    "name": { "en": "Dodge / RAM", "ar": "دودج / رام" },
+    "years": { "from": 2006, "to": null },
+    "onRequest": true,
+    "blurb": {
+      "en": "Ask us about Dodge and RAM parts. Availability is confirmed on request.",
+      "ar": "اسألنا عن قطع دودج ورام. التوفر بنأكده حسب الطلب."
+    }
+  }
+]
