@@ -90,13 +90,25 @@
     }
   },
   {
-    "id": "dodge-ram",
-    "name": { "en": "Dodge / RAM", "ar": "دودج / رام" },
+    "id": "dodge",
+    "name": { "en": "Dodge", "ar": "دودج" },
     "years": { "from": 2006, "to": null },
     "onRequest": true,
+    "partial": true,
     "blurb": {
-      "en": "Ask us about Dodge and RAM parts. Availability is confirmed on request.",
-      "ar": "اسألنا عن قطع دودج ورام. التوفر بنأكده حسب الطلب."
+      "en": "We stock some Dodge parts. This is a partial range, not the full line.",
+      "ar": "عندنا تشكيلة من قطع دودج. دي تشكيلة جزئية، مش كل قطع الموديل."
+    }
+  },
+  {
+    "id": "ram",
+    "name": { "en": "RAM", "ar": "رام" },
+    "years": { "from": 2006, "to": null },
+    "onRequest": true,
+    "partial": true,
+    "blurb": {
+      "en": "We stock some RAM parts. This is a partial range, not the full line.",
+      "ar": "عندنا تشكيلة من قطع رام. دي تشكيلة جزئية، مش كل قطع الموديل."
     }
   }
 ]

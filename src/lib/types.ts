@@ -6,12 +6,24 @@ export type YearRange = { from: number; to: number | null };
 
 export interface SiteConfig {
   brand: Localized;
+  tagline: Localized;
+  owner: Localized;
   whatsapp: string;
   whatsappIsPlaceholder: boolean;
   phoneDisplay: string;
   address: Localized;
-  hours: Localized;
+  postalCode: string;
   mapUrl: string;
+  placeId: string;
+  mapEmbedQuery: string;
+  hours: Localized;
+  hoursSchedule: {
+    opens: string;
+    closes: string;
+    closedWeekday: string;
+    timeZone: string;
+  };
+  payment: Localized;
   email: string;
   instagram: string;
   catalogueIsDemo: boolean;
@@ -28,6 +40,7 @@ export interface Model {
   name: Localized;
   years: YearRange;
   onRequest: boolean;
+  partial?: boolean;
   blurb: Localized;
 }
 

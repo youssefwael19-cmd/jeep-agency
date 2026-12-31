@@ -2,7 +2,10 @@
   {
     "id": "front-brake-pads",
     "partNumber": "JA-BRK-001",
-    "name": { "en": "Front Brake Pads", "ar": "تيل فرامل أمامي" },
+    "name": {
+      "en": "Front Brake Pads",
+      "ar": "تيل فرامل أمامي"
+    },
     "category": "brakes",
     "price": null,
     "featured": true,
@@ -16,7 +19,10 @@
   {
     "id": "oil-filter",
     "partNumber": "JA-FLT-001",
-    "name": { "en": "Oil Filter", "ar": "فلتر زيت" },
+    "name": {
+      "en": "Oil Filter",
+      "ar": "فلتر زيت"
+    },
     "category": "filters",
     "price": null,
     "featured": true,
@@ -30,21 +36,27 @@
   {
     "id": "front-shock-absorber",
     "partNumber": "JA-SUS-001",
-    "name": { "en": "Front Shock Absorber", "ar": "مساعد أمامي" },
+    "name": {
+      "en": "Front Shock Absorber",
+      "ar": "مساعد أمامي"
+    },
     "category": "suspension",
     "price": null,
     "featured": true,
     "keywords": "مساعدين مساعد امامي عفشة سوست shock absorber strut",
     "description": {
-      "en": "Front shock absorber for the listed models. Original and OEM options can be quoted on request.",
-      "ar": "مساعد أمامي للموديلات الموجودة في القائمة. متاح أصلية و OEM حسب الطلب."
+      "en": "Front shock absorber for the listed models. Message us to confirm fitment and price.",
+      "ar": "مساعد أمامي للموديلات الموجودة في القائمة. كلمنا على واتساب لتأكيد التوافق والسعر."
     },
     "fitment": "all"
   },
   {
     "id": "headlight-assembly",
     "partNumber": "JA-LGT-001",
-    "name": { "en": "Headlight Assembly", "ar": "كشاف أمامي" },
+    "name": {
+      "en": "Headlight Assembly",
+      "ar": "كشاف أمامي"
+    },
     "category": "lights",
     "price": null,
     "featured": true,
@@ -54,18 +66,45 @@
       "ar": "وحدة كشاف أمامي كاملة. الشكل والوصلة بيختلفوا حسب الموديل والسنة، فابعتلنا رقم الشاسيه أو صورة الكشاف القديم."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "grand-cherokee", "from": 2011, "to": null },
-      { "model": "cherokee", "from": 2014, "to": null },
-      { "model": "compass", "from": 2017, "to": null },
-      { "model": "renegade", "from": 2015, "to": null },
-      { "model": "gladiator", "from": 2020, "to": null }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2011,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2014,
+        "to": null
+      },
+      {
+        "model": "compass",
+        "from": 2017,
+        "to": null
+      },
+      {
+        "model": "renegade",
+        "from": 2015,
+        "to": null
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      }
     ]
   },
   {
     "id": "side-mirror",
     "partNumber": "JA-BDY-003",
-    "name": { "en": "Side Mirror", "ar": "مراية جانبية" },
+    "name": {
+      "en": "Side Mirror",
+      "ar": "مراية جانبية"
+    },
     "category": "body",
     "price": null,
     "featured": true,
@@ -79,7 +118,10 @@
   {
     "id": "water-pump",
     "partNumber": "JA-ENG-002",
-    "name": { "en": "Water Pump", "ar": "طرمبة مياه" },
+    "name": {
+      "en": "Water Pump",
+      "ar": "طرمبة مياه"
+    },
     "category": "engine",
     "price": null,
     "featured": true,
@@ -89,16 +131,40 @@
       "ar": "طرمبة مياه تبريد المحرك. القطعة المناسبة بتختلف حسب سعة المحرك، فابعتلنا رقم الشاسيه أو رقم المحرك."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "grand-cherokee", "from": 2006, "to": null },
-      { "model": "cherokee", "from": 2006, "to": null },
-      { "model": "dodge-ram", "from": 2006, "to": null }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "dodge",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "ram",
+        "from": 2006,
+        "to": null
+      }
     ]
   },
   {
     "id": "engine-oil",
     "partNumber": "JA-OIL-001",
-    "name": { "en": "Engine Oil", "ar": "زيت موتور" },
+    "name": {
+      "en": "Engine Oil",
+      "ar": "زيت موتور"
+    },
     "category": "oils",
     "price": null,
     "featured": true,
@@ -112,7 +178,10 @@
   {
     "id": "roof-rack",
     "partNumber": "JA-ACC-001",
-    "name": { "en": "Roof Rack", "ar": "حمالة سقف" },
+    "name": {
+      "en": "Roof Rack",
+      "ar": "حمالة سقف"
+    },
     "category": "accessories",
     "price": null,
     "featured": true,
@@ -122,17 +191,40 @@
       "ar": "حمالة سقف لزيادة مساحة العفش. طريق التثبيت بيختلف حسب الموديل ونوع السقف، فابعتلنا صورة لسقف العربية."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "gladiator", "from": 2020, "to": null },
-      { "model": "grand-cherokee", "from": 2011, "to": null },
-      { "model": "renegade", "from": 2015, "to": null },
-      { "model": "compass", "from": 2007, "to": 2017 }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2011,
+        "to": null
+      },
+      {
+        "model": "renegade",
+        "from": 2015,
+        "to": null
+      },
+      {
+        "model": "compass",
+        "from": 2007,
+        "to": 2017
+      }
     ]
   },
   {
     "id": "engine-mount",
     "partNumber": "JA-ENG-001",
-    "name": { "en": "Engine Mount", "ar": "كرسي موتور" },
+    "name": {
+      "en": "Engine Mount",
+      "ar": "كرسي موتور"
+    },
     "category": "engine",
     "price": null,
     "featured": false,
@@ -142,16 +234,35 @@
       "ar": "كرسي موتور لتقليل الاهتزاز. قولنا سعة المحرك وهل محتاج الكرسي الشمال أو اليمين أو الخلفي."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "grand-cherokee", "from": 2006, "to": 2010 },
-      { "model": "cherokee", "from": 2006, "to": 2013 },
-      { "model": "liberty", "from": 2006, "to": 2012 }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2006,
+        "to": 2010
+      },
+      {
+        "model": "cherokee",
+        "from": 2006,
+        "to": 2013
+      },
+      {
+        "model": "liberty",
+        "from": 2006,
+        "to": 2012
+      }
     ]
   },
   {
     "id": "radiator-hose-kit",
     "partNumber": "JA-ENG-003",
-    "name": { "en": "Radiator Hose Kit", "ar": "طقم خراطيم الردياتير" },
+    "name": {
+      "en": "Radiator Hose Kit",
+      "ar": "طقم خراطيم الردياتير"
+    },
     "category": "engine",
     "price": null,
     "featured": false,
@@ -161,16 +272,35 @@
       "ar": "خراطيم الردياتير العلوي والسفلي. أكدلنا المحرك وسنة الموديل عشان الانحناءات والوصلات تظبط."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "grand-cherokee", "from": 2011, "to": null },
-      { "model": "cherokee", "from": 2014, "to": null },
-      { "model": "compass", "from": 2007, "to": 2017 }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2011,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2014,
+        "to": null
+      },
+      {
+        "model": "compass",
+        "from": 2007,
+        "to": 2017
+      }
     ]
   },
   {
     "id": "timing-chain-kit",
     "partNumber": "JA-ENG-004",
-    "name": { "en": "Timing Chain Kit", "ar": "طقم سير التقسيمة" },
+    "name": {
+      "en": "Timing Chain Kit",
+      "ar": "طقم سير التقسيمة"
+    },
     "category": "engine",
     "price": null,
     "featured": false,
@@ -180,16 +310,40 @@
       "ar": "طقم جنزير تقسيمة مع الأدلة والشدام. بنأكد كود المحرك قبل تحديد السعر."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2012, "to": null },
-      { "model": "grand-cherokee", "from": 2011, "to": null },
-      { "model": "cherokee", "from": 2014, "to": null },
-      { "model": "dodge-ram", "from": 2009, "to": null }
+      {
+        "model": "wrangler",
+        "from": 2012,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2011,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2014,
+        "to": null
+      },
+      {
+        "model": "dodge",
+        "from": 2009,
+        "to": null
+      },
+      {
+        "model": "ram",
+        "from": 2009,
+        "to": null
+      }
     ]
   },
   {
     "id": "transmission-filter-kit",
     "partNumber": "JA-TRN-001",
-    "name": { "en": "Transmission Filter Kit", "ar": "طقم فلتر الفتيس" },
+    "name": {
+      "en": "Transmission Filter Kit",
+      "ar": "طقم فلتر الفتيس"
+    },
     "category": "transmission",
     "price": null,
     "featured": false,
@@ -199,17 +353,45 @@
       "ar": "طقم فلتر فتيس أوتوماتيك مع جوان الكرتير. قولنا نوع الفتيس وسنة الموديل."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2012, "to": null },
-      { "model": "grand-cherokee", "from": 2011, "to": null },
-      { "model": "cherokee", "from": 2014, "to": null },
-      { "model": "gladiator", "from": 2020, "to": null },
-      { "model": "dodge-ram", "from": 2006, "to": null }
+      {
+        "model": "wrangler",
+        "from": 2012,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2011,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2014,
+        "to": null
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      },
+      {
+        "model": "dodge",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "ram",
+        "from": 2006,
+        "to": null
+      }
     ]
   },
   {
     "id": "clutch-kit",
     "partNumber": "JA-TRN-002",
-    "name": { "en": "Clutch Kit", "ar": "طقم دبرياج" },
+    "name": {
+      "en": "Clutch Kit",
+      "ar": "طقم دبرياج"
+    },
     "category": "transmission",
     "price": null,
     "featured": false,
@@ -219,16 +401,35 @@
       "ar": "طقم ديسك واسطوانة وبلي الدبرياج للجيبات المانيوال. أكدلنا المحرك والفتيس الأول."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": 2017 },
-      { "model": "cherokee", "from": 2006, "to": 2013 },
-      { "model": "liberty", "from": 2006, "to": 2012 },
-      { "model": "compass", "from": 2007, "to": 2016 }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": 2017
+      },
+      {
+        "model": "cherokee",
+        "from": 2006,
+        "to": 2013
+      },
+      {
+        "model": "liberty",
+        "from": 2006,
+        "to": 2012
+      },
+      {
+        "model": "compass",
+        "from": 2007,
+        "to": 2016
+      }
     ]
   },
   {
     "id": "transfer-case-chain",
     "partNumber": "JA-TRN-003",
-    "name": { "en": "Transfer Case Chain", "ar": "جنزير عصاية الدبل" },
+    "name": {
+      "en": "Transfer Case Chain",
+      "ar": "جنزير عصاية الدبل"
+    },
     "category": "transmission",
     "price": null,
     "featured": false,
@@ -238,16 +439,35 @@
       "ar": "جنزير عصاية الدبل لموديلات الدفع الرباعي. ابعت رقم الشاسيه عشان نأكد نوع الترانسفير."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "liberty", "from": 2006, "to": 2012 },
-      { "model": "commander", "from": 2006, "to": 2010 },
-      { "model": "gladiator", "from": 2020, "to": null }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "liberty",
+        "from": 2006,
+        "to": 2012
+      },
+      {
+        "model": "commander",
+        "from": 2006,
+        "to": 2010
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      }
     ]
   },
   {
     "id": "rear-brake-discs",
     "partNumber": "JA-BRK-002",
-    "name": { "en": "Rear Brake Discs", "ar": "هوبات فرامل خلفية" },
+    "name": {
+      "en": "Rear Brake Discs",
+      "ar": "هوبات فرامل خلفية"
+    },
     "category": "brakes",
     "price": null,
     "featured": false,
@@ -257,18 +477,50 @@
       "ar": "هوبات فرامل خلفية بالجوز حسب التوفر. أكدلنا الموديل والسنة وهل الهوب سادة ولا مهوي."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "grand-cherokee", "from": 2006, "to": null },
-      { "model": "cherokee", "from": 2008, "to": null },
-      { "model": "compass", "from": 2007, "to": null },
-      { "model": "gladiator", "from": 2020, "to": null },
-      { "model": "dodge-ram", "from": 2006, "to": null }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2008,
+        "to": null
+      },
+      {
+        "model": "compass",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      },
+      {
+        "model": "dodge",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "ram",
+        "from": 2006,
+        "to": null
+      }
     ]
   },
   {
     "id": "brake-caliper",
     "partNumber": "JA-BRK-003",
-    "name": { "en": "Brake Caliper", "ar": "كاليبر فرامل" },
+    "name": {
+      "en": "Brake Caliper",
+      "ar": "كاليبر فرامل"
+    },
     "category": "brakes",
     "price": null,
     "featured": false,
@@ -278,17 +530,45 @@
       "ar": "كاليبر فرامل كامل. قولنا العجلة اللي فيها الكاليبر وابعت صورة للكاليبر القديم لو تقدر."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "grand-cherokee", "from": 2011, "to": null },
-      { "model": "cherokee", "from": 2014, "to": null },
-      { "model": "gladiator", "from": 2020, "to": null },
-      { "model": "dodge-ram", "from": 2009, "to": null }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2011,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2014,
+        "to": null
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      },
+      {
+        "model": "dodge",
+        "from": 2009,
+        "to": null
+      },
+      {
+        "model": "ram",
+        "from": 2009,
+        "to": null
+      }
     ]
   },
   {
     "id": "coil-spring-pair",
     "partNumber": "JA-SUS-002",
-    "name": { "en": "Coil Spring Pair", "ar": "جوز سوست" },
+    "name": {
+      "en": "Coil Spring Pair",
+      "ar": "جوز سوست"
+    },
     "category": "suspension",
     "price": null,
     "featured": false,
@@ -298,16 +578,35 @@
       "ar": "جوز سوست أمامي أو خلفي. قولنا الموديل والمحرك وهل العربية على ارتفاعها الأصلي ولا معمولة عالية."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "grand-cherokee", "from": 2006, "to": null },
-      { "model": "liberty", "from": 2006, "to": 2012 },
-      { "model": "commander", "from": 2006, "to": 2010 }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "liberty",
+        "from": 2006,
+        "to": 2012
+      },
+      {
+        "model": "commander",
+        "from": 2006,
+        "to": 2010
+      }
     ]
   },
   {
     "id": "lower-control-arm",
     "partNumber": "JA-SUS-003",
-    "name": { "en": "Lower Control Arm", "ar": "مقص سفلي" },
+    "name": {
+      "en": "Lower Control Arm",
+      "ar": "مقص سفلي"
+    },
     "category": "suspension",
     "price": null,
     "featured": false,
@@ -317,17 +616,40 @@
       "ar": "مقص سفلي بالجلب. قولنا المكان أمامي ولا خلفي والناحية المطلوبة."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "grand-cherokee", "from": 2006, "to": 2010 },
-      { "model": "commander", "from": 2006, "to": 2010 },
-      { "model": "liberty", "from": 2006, "to": 2012 },
-      { "model": "cherokee", "from": 2006, "to": 2013 }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2006,
+        "to": 2010
+      },
+      {
+        "model": "commander",
+        "from": 2006,
+        "to": 2010
+      },
+      {
+        "model": "liberty",
+        "from": 2006,
+        "to": 2012
+      },
+      {
+        "model": "cherokee",
+        "from": 2006,
+        "to": 2013
+      }
     ]
   },
   {
     "id": "air-filter",
     "partNumber": "JA-FLT-002",
-    "name": { "en": "Air Filter", "ar": "فلتر هواء" },
+    "name": {
+      "en": "Air Filter",
+      "ar": "فلتر هواء"
+    },
     "category": "filters",
     "price": null,
     "featured": false,
@@ -341,7 +663,10 @@
   {
     "id": "cabin-air-filter",
     "partNumber": "JA-FLT-003",
-    "name": { "en": "Cabin Air Filter", "ar": "فلتر تكييف" },
+    "name": {
+      "en": "Cabin Air Filter",
+      "ar": "فلتر تكييف"
+    },
     "category": "filters",
     "price": null,
     "featured": false,
@@ -351,18 +676,45 @@
       "ar": "فلتر تكييف لهوا أنضف جوه العربية. ابعت الموديل والسنة عشان نأكد المقاس."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2018, "to": null },
-      { "model": "grand-cherokee", "from": 2006, "to": null },
-      { "model": "cherokee", "from": 2008, "to": null },
-      { "model": "compass", "from": 2007, "to": null },
-      { "model": "renegade", "from": 2015, "to": null },
-      { "model": "gladiator", "from": 2020, "to": null }
+      {
+        "model": "wrangler",
+        "from": 2018,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2008,
+        "to": null
+      },
+      {
+        "model": "compass",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "renegade",
+        "from": 2015,
+        "to": null
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      }
     ]
   },
   {
     "id": "front-grille",
     "partNumber": "JA-BDY-001",
-    "name": { "en": "Front Grille", "ar": "شبكة أمامية" },
+    "name": {
+      "en": "Front Grille",
+      "ar": "شبكة أمامية"
+    },
     "category": "body",
     "price": null,
     "featured": false,
@@ -372,16 +724,35 @@
       "ar": "شبكة أمامية كاملة أو شبكة داخلية. قولنا الموديل والسنة والفئة عشان الشكل واللون يظبطوا."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "gladiator", "from": 2020, "to": null },
-      { "model": "cherokee", "from": 2014, "to": 2023 },
-      { "model": "grand-cherokee", "from": 2011, "to": null }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2014,
+        "to": 2023
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2011,
+        "to": null
+      }
     ]
   },
   {
     "id": "front-bumper",
     "partNumber": "JA-BDY-002",
-    "name": { "en": "Front Bumper", "ar": "أكصدام أمامي" },
+    "name": {
+      "en": "Front Bumper",
+      "ar": "أكصدام أمامي"
+    },
     "category": "body",
     "price": null,
     "featured": false,
@@ -391,16 +762,35 @@
       "ar": "أكصدام أمامي عادي أو حديد حسب الموديل. ابعت صورة للأكصدام الحالي ورقم الشاسيه."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "gladiator", "from": 2020, "to": null },
-      { "model": "cherokee", "from": 2006, "to": 2013 },
-      { "model": "compass", "from": 2007, "to": 2017 }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2006,
+        "to": 2013
+      },
+      {
+        "model": "compass",
+        "from": 2007,
+        "to": 2017
+      }
     ]
   },
   {
     "id": "hood",
     "partNumber": "JA-BDY-004",
-    "name": { "en": "Hood", "ar": "كبوت" },
+    "name": {
+      "en": "Hood",
+      "ar": "كبوت"
+    },
     "category": "body",
     "price": null,
     "featured": false,
@@ -410,16 +800,35 @@
       "ar": "لوح الكبوت. أكد الموديل والسنة وكود اللون. الدهان والتركيب ممكن بالطلب."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": 2017 },
-      { "model": "cherokee", "from": 2006, "to": 2013 },
-      { "model": "grand-cherokee", "from": 2006, "to": 2010 },
-      { "model": "compass", "from": 2007, "to": 2017 }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": 2017
+      },
+      {
+        "model": "cherokee",
+        "from": 2006,
+        "to": 2013
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2006,
+        "to": 2010
+      },
+      {
+        "model": "compass",
+        "from": 2007,
+        "to": 2017
+      }
     ]
   },
   {
     "id": "tail-light",
     "partNumber": "JA-LGT-002",
-    "name": { "en": "Tail Light", "ar": "كشاف خلفي" },
+    "name": {
+      "en": "Tail Light",
+      "ar": "كشاف خلفي"
+    },
     "category": "lights",
     "price": null,
     "featured": false,
@@ -429,18 +838,45 @@
       "ar": "كشاف خلفي كامل. قولنا الناحية وهل العربية بكشافات LED ولا عادي من المصنع."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "grand-cherokee", "from": 2006, "to": null },
-      { "model": "cherokee", "from": 2006, "to": null },
-      { "model": "compass", "from": 2007, "to": null },
-      { "model": "renegade", "from": 2015, "to": null },
-      { "model": "gladiator", "from": 2020, "to": null }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "compass",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "renegade",
+        "from": 2015,
+        "to": null
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      }
     ]
   },
   {
     "id": "fog-lamp-kit",
     "partNumber": "JA-LGT-003",
-    "name": { "en": "Fog Lamp Kit", "ar": "طقم كشافات شبورة" },
+    "name": {
+      "en": "Fog Lamp Kit",
+      "ar": "طقم كشافات شبورة"
+    },
     "category": "lights",
     "price": null,
     "featured": false,
@@ -454,7 +890,10 @@
   {
     "id": "car-battery",
     "partNumber": "JA-ELC-001",
-    "name": { "en": "Car Battery", "ar": "بطارية" },
+    "name": {
+      "en": "Car Battery",
+      "ar": "بطارية"
+    },
     "category": "electrical",
     "price": null,
     "featured": false,
@@ -468,7 +907,10 @@
   {
     "id": "alternator",
     "partNumber": "JA-ELC-002",
-    "name": { "en": "Alternator", "ar": "دينامو" },
+    "name": {
+      "en": "Alternator",
+      "ar": "دينامو"
+    },
     "category": "electrical",
     "price": null,
     "featured": false,
@@ -478,18 +920,50 @@
       "ar": "دينامو مناسب للمحرك والأحمال الكهربية. ابعت رقم الشاسيه وصورة استيكر الدينامو القديم."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "grand-cherokee", "from": 2006, "to": null },
-      { "model": "cherokee", "from": 2006, "to": null },
-      { "model": "compass", "from": 2007, "to": null },
-      { "model": "gladiator", "from": 2020, "to": null },
-      { "model": "dodge-ram", "from": 2006, "to": null }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "compass",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      },
+      {
+        "model": "dodge",
+        "from": 2006,
+        "to": null
+      },
+      {
+        "model": "ram",
+        "from": 2006,
+        "to": null
+      }
     ]
   },
   {
     "id": "starter-motor",
     "partNumber": "JA-ELC-003",
-    "name": { "en": "Starter Motor", "ar": "مارش" },
+    "name": {
+      "en": "Starter Motor",
+      "ar": "مارش"
+    },
     "category": "electrical",
     "price": null,
     "featured": false,
@@ -499,17 +973,45 @@
       "ar": "مارش للموديلات الموجودة في القائمة. أكد سعة المحرك قبل الطلب."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": 2017 },
-      { "model": "grand-cherokee", "from": 2006, "to": 2013 },
-      { "model": "cherokee", "from": 2006, "to": 2013 },
-      { "model": "liberty", "from": 2006, "to": 2012 },
-      { "model": "dodge-ram", "from": 2006, "to": 2018 }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": 2017
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2006,
+        "to": 2013
+      },
+      {
+        "model": "cherokee",
+        "from": 2006,
+        "to": 2013
+      },
+      {
+        "model": "liberty",
+        "from": 2006,
+        "to": 2012
+      },
+      {
+        "model": "dodge",
+        "from": 2006,
+        "to": 2018
+      },
+      {
+        "model": "ram",
+        "from": 2006,
+        "to": 2018
+      }
     ]
   },
   {
     "id": "seat-cover-set",
     "partNumber": "JA-INT-001",
-    "name": { "en": "Seat Cover Set", "ar": "طقم كسوة مقاعد" },
+    "name": {
+      "en": "Seat Cover Set",
+      "ar": "طقم كسوة مقاعد"
+    },
     "category": "interior",
     "price": null,
     "featured": false,
@@ -523,7 +1025,10 @@
   {
     "id": "floor-mat-set",
     "partNumber": "JA-INT-002",
-    "name": { "en": "Floor Mat Set", "ar": "طقم دواسات" },
+    "name": {
+      "en": "Floor Mat Set",
+      "ar": "طقم دواسات"
+    },
     "category": "interior",
     "price": null,
     "featured": false,
@@ -537,7 +1042,10 @@
   {
     "id": "side-steps",
     "partNumber": "JA-ACC-002",
-    "name": { "en": "Side Steps", "ar": "عتب جانبي" },
+    "name": {
+      "en": "Side Steps",
+      "ar": "عتب جانبي"
+    },
     "category": "accessories",
     "price": null,
     "featured": false,
@@ -547,16 +1055,35 @@
       "ar": "عتب جانبي يسهل الركوب. قولنا الموديل والسنة عشان نأكد أماكن التثبيت."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "gladiator", "from": 2020, "to": null },
-      { "model": "grand-cherokee", "from": 2011, "to": null },
-      { "model": "cherokee", "from": 2014, "to": 2023 }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2011,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2014,
+        "to": 2023
+      }
     ]
   },
   {
     "id": "mud-flaps",
     "partNumber": "JA-ACC-003",
-    "name": { "en": "Mud Flaps", "ar": "تلبيسة كاوتش" },
+    "name": {
+      "en": "Mud Flaps",
+      "ar": "تلبيسة كاوتش"
+    },
     "category": "accessories",
     "price": null,
     "featured": false,
@@ -566,16 +1093,35 @@
       "ar": "طقم تلبيسة كاوتش لحماية البودي من الحصى والطين. قولنا الموديل والسنة وهل العربية معمولة عالية."
     },
     "fitment": [
-      { "model": "wrangler", "from": 2007, "to": null },
-      { "model": "gladiator", "from": 2020, "to": null },
-      { "model": "grand-cherokee", "from": 2011, "to": null },
-      { "model": "cherokee", "from": 2014, "to": 2023 }
+      {
+        "model": "wrangler",
+        "from": 2007,
+        "to": null
+      },
+      {
+        "model": "gladiator",
+        "from": 2020,
+        "to": null
+      },
+      {
+        "model": "grand-cherokee",
+        "from": 2011,
+        "to": null
+      },
+      {
+        "model": "cherokee",
+        "from": 2014,
+        "to": 2023
+      }
     ]
   },
   {
     "id": "coolant",
     "partNumber": "JA-OIL-002",
-    "name": { "en": "Coolant", "ar": "مياه تبريد" },
+    "name": {
+      "en": "Coolant",
+      "ar": "مياه تبريد"
+    },
     "category": "oils",
     "price": null,
     "featured": false,
@@ -589,7 +1135,10 @@
   {
     "id": "brake-fluid",
     "partNumber": "JA-OIL-003",
-    "name": { "en": "Brake Fluid", "ar": "سائل فرامل" },
+    "name": {
+      "en": "Brake Fluid",
+      "ar": "سائل فرامل"
+    },
     "category": "oils",
     "price": null,
     "featured": false,

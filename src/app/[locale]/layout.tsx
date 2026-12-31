@@ -56,8 +56,13 @@ export async function generateMetadata({
     applicationName: site.brand.en,
     keywords:
       locale === "ar"
-        ? ["قطع غيار جيب", "قطع غيار جيب في مصر", "جيب رانجلر", "جيب جراند شيروكي", "Jeep Agency"]
-        : ["Jeep spare parts Egypt", "Jeep parts", "Jeep Wrangler parts", "Jeep Grand Cherokee parts", "Jeep Agency"],
+        ? ["وكالة الجيب", "قطع غيار جيب", "قطع غيار جيب في مصر", "جيب رانجلر", "جيب جراند شيروكي", "قطع غيار دودج", "قطع غيار رام", "Jeep Agency"]
+        : ["Jeep Agency", "Jeep spare parts Egypt", "Jeep parts", "Jeep Wrangler parts", "Jeep Grand Cherokee parts", "Dodge parts", "RAM parts", "6th of October"],
+    icons: {
+      icon: [{ url: "/logo.svg", type: "image/svg+xml" }],
+      shortcut: "/logo.svg",
+      apple: "/logo.svg",
+    },
     alternates: {
       canonical: `/${locale}`,
       languages: {
@@ -78,7 +83,10 @@ export async function generateMetadata({
           url: "/images/hero-jeep.webp",
           width: 960,
           height: 505,
-          alt: "Jeep Agency — every part for every Jeep",
+          alt:
+            locale === "ar"
+              ? "وكالة الجيب — قطع غيار جيب من 2006 حتى اليوم"
+              : "Jeep Agency — Jeep spare parts from 2006 to today",
         },
       ],
     },
@@ -116,24 +124,43 @@ export default async function LocaleLayout({
     alternateName: site.brand.ar,
     url: siteUrl,
     image: `${siteUrl}/images/hero-jeep.webp`,
-    logo: `${siteUrl}/icon.svg`,
+    logo: `${siteUrl}/logo.svg`,
     description: site.seo.description[locale],
-    slogan:
-      locale === "ar"
-        ? "كل قطعة. لكل جيب. من 2006 لحد النهارده."
-        : "Every part for every Jeep. 2006 to today.",
-    areaServed: {
-      "@type": "Country",
-      name: locale === "ar" ? "مصر" : "Egypt",
+    slogan: site.tagline[locale],
+    founder: {
+      "@type": "Person",
+      name: site.owner[locale],
+      alternateName: site.owner[locale === "ar" ? "en" : "ar"],
     },
+    telephone: `+${site.whatsapp.replace(/\D/g, "")}`,
     address: {
       "@type": "PostalAddress",
+      streetAddress: "Vodafone Square, Shabana Mall, Central Axis",
+      addressLocality: "6th of October City",
+      addressRegion: "Giza",
+      postalCode: site.postalCode,
       addressCountry: "EG",
     },
+    hasMap: site.mapUrl,
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        // Friday is closed: it is left out of dayOfWeek.
+        dayOfWeek: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Saturday"],
+        opens: site.hoursSchedule.opens,
+        closes: site.hoursSchedule.closes,
+      },
+    ],
+    paymentAccepted: "InstaPay, Vodafone Cash, mobile wallets",
+    currenciesAccepted: "EGP",
+    areaServed: [
+      { "@type": "Country", name: locale === "ar" ? "مصر" : "Egypt" },
+      {
+        "@type": "Place",
+        name: locale === "ar" ? "الشحن للخارج عبر واتساب" : "International shipping arranged on WhatsApp",
+      },
+    ],
     knowsLanguage: ["ar", "en"],
-    ...(site.whatsappIsPlaceholder
-      ? {}
-      : { telephone: `+${site.whatsapp.replace(/\D/g, "")}` }),
     ...(site.instagram ? { sameAs: [site.instagram] } : {}),
   };
 

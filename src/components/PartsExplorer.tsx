@@ -163,6 +163,7 @@ export default function PartsExplorer({
                   <option key={item.id} value={item.id}>
                     {item.name[locale]} — {formatYearRange(item.years, locale)}
                     {item.onRequest ? ` (${t.models.onRequest})` : ""}
+                    {item.partial ? ` — ${t.models.partial}` : ""}
                   </option>
                 ))}
               </select>
@@ -207,6 +208,7 @@ export default function PartsExplorer({
               </span>
             )}
           </div>
+          {modelInfo?.partial && <p className="model-partial-note">{t.models.partialNote}</p>}
 
           {filtered.length > 0 ? (
             <div className="parts-grid">

@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useState, type ChangeEvent, type FormEvent } from "react";
 import { copy } from "@/lib/copy";
-import { CURRENT_YEAR, models } from "@/lib/data";
+import { CURRENT_YEAR, models, site } from "@/lib/data";
 import type { Locale } from "@/lib/types";
 import { waEnquiryMessage, waUrl } from "@/lib/whatsapp";
 import { CheckIcon, CloseIcon, TrashIcon, UploadIcon, WhatsAppIcon } from "./Icons";
@@ -116,7 +116,7 @@ export default function EnquiryForm({ locale, initial }: EnquiryFormProps) {
         const shareData: ShareData = {
           files: [file],
           text: message,
-          title: locale === "ar" ? "استفسار عن قطعة — Jeep Agency" : "Jeep Agency part enquiry",
+          title: locale === "ar" ? `استفسار عن قطعة — ${site.brand.ar}` : `${site.brand.en} part enquiry`,
         };
         if (shareNavigator.share && shareNavigator.canShare?.(shareData)) {
           await shareNavigator.share(shareData);

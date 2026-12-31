@@ -118,9 +118,8 @@ export default async function RequestPage({
             <div className="form-card-head">
               <h2>{t.contact.formTitle}</h2>
               <span className="form-card-mark" aria-hidden="true">
-                <span className="brand-mark">
-                  <i /><i /><i /><i /><i /><i /><i />
-                </span>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/logo.svg" alt="" width={38} height={38} />
               </span>
             </div>
             <EnquiryForm locale={locale} initial={initial} />

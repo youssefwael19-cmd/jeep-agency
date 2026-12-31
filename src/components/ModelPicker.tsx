@@ -57,6 +57,7 @@ export default function ModelPicker({ locale }: { locale: Locale }) {
                     <span className="model-row-years">
                       {formatYearRange(model.years, locale)}
                       {model.onRequest && <em>{t.models.onRequest}</em>}
+                      {model.partial && <em className="is-partial">{t.models.partial}</em>}
                     </span>
                   </button>
                   <Link
@@ -91,6 +92,7 @@ export default function ModelPicker({ locale }: { locale: Locale }) {
                   <h3>{active.name[locale]}</h3>
                   <p className="model-card-years">{formatYearRange(active.years, locale)}</p>
                   <p className="model-card-blurb">{active.blurb[locale]}</p>
+                  {active.partial && <p className="model-card-partial">{t.models.partialNote}</p>}
                   <div className="model-card-actions">
                     {active.onRequest ? (
                       <a

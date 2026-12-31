@@ -24,7 +24,9 @@ export default function Footer({ locale }: { locale: Locale }) {
       <div className="container">
         <div className="footer-top">
           <div className="footer-brand-col">
-            <p className="footer-kicker">{t.hero.kicker}</p>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/logo.svg" alt={`${site.brand.en} — ${site.brand.ar}`} width={112} height={112} className="footer-logo" loading="lazy" />
+            <p className="footer-kicker">{site.tagline[locale]}</p>
             <p className="footer-blurb">{t.footer.blurb}</p>
             <a
               href={waUrl(waGeneralMessage(locale))}
@@ -74,6 +76,12 @@ export default function Footer({ locale }: { locale: Locale }) {
               <li>
                 <span>{site.hours[locale]}</span>
               </li>
+              <li>
+                <span>{t.contact.deliveryLabel}: {site.deliveryNote[locale]}</span>
+              </li>
+              <li>
+                <span>{t.contact.paymentLabel}: {site.payment[locale]}</span>
+              </li>
             </ul>
             <Link href={`/${locale}/credits`} className="footer-credits-link">
               {t.footer.credits}
@@ -96,7 +104,7 @@ export default function Footer({ locale }: { locale: Locale }) {
         )}
 
         <div className="footer-wordmark" aria-hidden="true">
-          Jeep Agency
+          {site.brand.en.toUpperCase()}
         </div>
 
         <div className="footer-bottom">

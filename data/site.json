@@ -1,39 +1,60 @@
 {
   "brand": {
     "en": "Jeep Agency",
-    "ar": "جيب إيجنسي"
+    "ar": "وكالة الجيب"
   },
-  "whatsapp": "201000000000",
-  "whatsappIsPlaceholder": true,
-  "phoneDisplay": "+20 100 000 0000",
+  "tagline": {
+    "en": "Import and trade of car spare parts",
+    "ar": "لأستيراد وتجارة قطع غيار السيارات"
+  },
+  "owner": {
+    "en": "Mohamed Wael Abdel Maqsoud",
+    "ar": "محمد وائل عبد المقصود"
+  },
+  "whatsapp": "201000487600",
+  "whatsappIsPlaceholder": false,
+  "phoneDisplay": "+20 100 048 7600",
   "address": {
-    "en": "Egypt — full address to be added soon",
-    "ar": "مصر — العنوان التفصيلي يُضاف قريبًا"
+    "en": "6th of October City, Vodafone Square, Shabana Mall, Central Axis, Giza, Egypt. Postal 3225008.",
+    "ar": "٦ أكتوبر - ميدان فودافون - مول شبانة - المحور المركزي"
   },
+  "postalCode": "3225008",
+  "mapUrl": "https://maps.app.goo.gl/skAC1TU86c6Ttm1r9",
+  "placeId": "0x145855e2d9ff1755:0x8ecf9f5d95eb87d4",
+  "mapEmbedQuery": "وكالة الجيب - لقطع غيار السيارات, 6th of October City, Giza, Egypt",
   "hours": {
-    "en": "Message us on WhatsApp for today's hours",
-    "ar": "راسلنا على واتساب لمعرفة مواعيد العمل"
+    "en": "Every day 10:00 AM – 9:00 PM. Closed Friday.",
+    "ar": "يوميًا من 10:00 صباحًا حتى 9:00 مساءً. الجمعة مغلق."
   },
-  "mapUrl": "",
+  "hoursSchedule": {
+    "opens": "10:00",
+    "closes": "21:00",
+    "closedWeekday": "Friday",
+    "timeZone": "Asia/Cairo"
+  },
+  "payment": {
+    "en": "InstaPay and mobile wallets such as Vodafone Cash.",
+    "ar": "إنستاباي والمحافظ الإلكترونية زي فودافون كاش."
+  },
+  "deliveryNote": {
+    "en": "Delivery across Egypt. Shipping abroad is arranged on WhatsApp.",
+    "ar": "توصيل لكل محافظات مصر. الشحن للخارج بنرتبه معاك على واتساب."
+  },
   "email": "",
   "instagram": "",
   "catalogueIsDemo": true,
-  "deliveryNote": {
-    "en": "Delivery across Egypt. Cost and time are confirmed on WhatsApp.",
-    "ar": "توصيل لكل محافظات مصر. التكلفة والمدة بنأكدها معاك على واتساب."
-  },
   "fitmentNote": {
     "en": "Send your VIN or car details and we will confirm the exact part before you order.",
     "ar": "ابعتلنا رقم الشاسيه أو بيانات العربية وهنأكدلك القطعة المناسبة قبل الطلب."
   },
   "seo": {
     "title": {
-      "en": "Jeep Agency — Every part for every Jeep, 2006 to today",
-      "ar": "جيب إيجنسي — قطع غيار جيب من 2006 لحد النهارده"
+      "en": "Jeep Agency | Jeep Spare Parts 2006 to Today",
+      "ar": "وكالة الجيب | Jeep Agency - قطع غيار جيب 2006 حتى اليوم"
     },
     "description": {
-      "en": "Genuine and OEM Jeep spare parts in Egypt for Wrangler, Grand Cherokee, Cherokee, Compass and more. Search by part, model and year. Ask on WhatsApp.",
-      "ar": "قطع غيار جيب أصلية و OEM في مصر للرانجلر والجراند شيروكي والشيروكي والكومباس وغيرها. ابحث بالقطعة أو الموديل أو السنة. اسأل على واتساب."
+      "en": "Jeep Agency (وكالة الجيب) imports and supplies Jeep spare parts from 2006 to today. Located in 6th of October City, Giza. Delivery across Egypt, shipping abroad arranged on WhatsApp. Pay by InstaPay or Vodafone Cash.",
+      "ar": "وكالة الجيب | Jeep Agency لاستيراد وتجارة قطع غيار السيارات في ٦ أكتوبر، الجيزة. قطع غيار جيب من 2006 حتى اليوم، توصيل لكل محافظات مصر وشحن للخارج عبر واتساب، والدفع عبر إنستاباي أو فودافون كاش. اسأل على واتساب."
     }
   }
 }

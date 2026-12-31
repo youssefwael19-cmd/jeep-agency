@@ -4521,3 +4521,172 @@ html[lang="ar"] .request-help h2 {
     transition: none !important;
   }
 }
+
+/* Shop logo, facts and opening status ------------------------------------- */
+
+.brand-logo {
+  display: block;
+  width: 62px;
+  height: 62px;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+.cat-ask-mark img {
+  display: block;
+  width: 54px;
+  height: 54px;
+  border-radius: 13px;
+}
+
+.footer-logo {
+  display: block;
+  width: 112px;
+  height: 112px;
+  margin-bottom: 20px;
+  border-radius: 18px;
+  box-shadow: 0 0 0 1px rgba(246, 241, 231, 0.16);
+}
+
+.form-card-mark img {
+  display: block;
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+}
+
+.contact-owner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 0.92rem;
+}
+
+.contact-owner small {
+  color: var(--muted);
+  font-size: 0.76rem;
+}
+
+.contact-owner strong {
+  font-weight: 600;
+}
+
+.contact-info-grid .contact-info:first-child {
+  grid-column: 1 / -1;
+}
+
+.open-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.74rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.open-status i {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.open-status.is-open {
+  background: rgba(35, 102, 67, 0.12);
+  color: #1f6a45;
+}
+
+.open-status.is-closed {
+  background: rgba(221, 90, 43, 0.1);
+  color: #9a3f20;
+}
+
+.contact-map {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--paper);
+}
+
+.contact-map iframe {
+  display: block;
+  width: 100%;
+  height: 235px;
+  border: 0;
+}
+
+.model-row-years em.is-partial {
+  padding: 2px 7px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.model-row.is-active .model-row-years em.is-partial {
+  border-color: rgba(246, 241, 231, 0.4);
+  color: rgba(246, 241, 231, 0.8);
+}
+
+.model-card-partial {
+  width: fit-content;
+  max-width: 38ch;
+  margin-top: 11px;
+  padding: 7px 11px;
+  border: 1px solid rgba(246, 241, 231, 0.22);
+  border-radius: 12px;
+  color: rgba(246, 241, 231, 0.82);
+  font-size: 0.79rem;
+  line-height: 1.65;
+}
+
+.model-partial-note {
+  margin: -4px 0 16px;
+  padding: 10px 14px;
+  border: 1px solid rgba(221, 90, 43, 0.24);
+  border-radius: 12px;
+  background: rgba(221, 90, 43, 0.08);
+  color: var(--ink);
+  font-size: 0.84rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 1000px) {
+  .brand-logo {
+    width: 54px;
+    height: 54px;
+  }
+}
+
+@media (max-width: 700px) {
+  .contact-info-grid .contact-info:first-child {
+    grid-column: auto;
+  }
+
+  .contact-map iframe {
+    height: 210px;
+  }
+
+  .footer-logo {
+    width: 92px;
+    height: 92px;
+  }
+
+  .model-row-years {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+    white-space: normal;
+    text-align: end;
+  }
+}

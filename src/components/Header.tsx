@@ -4,27 +4,11 @@ import { Suspense, useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { copy } from "@/lib/copy";
+import { site } from "@/lib/data";
 import type { Locale } from "@/lib/types";
 import { waGeneralMessage, waUrl } from "@/lib/whatsapp";
 import LanguageSwitch from "./LanguageSwitch";
 import { CloseIcon, WhatsAppIcon } from "./Icons";
-
-function BrandMark() {
-  return (
-    <span className="brand">
-      <span className="brand-mark" aria-hidden="true">
-        <i />
-        <i />
-        <i />
-        <i />
-        <i />
-        <i />
-        <i />
-      </span>
-      <span className="brand-word">Jeep Agency</span>
-    </span>
-  );
-}
 
 export default function Header({ locale }: { locale: Locale }) {
   const t = copy[locale];
@@ -70,8 +54,10 @@ export default function Header({ locale }: { locale: Locale }) {
     <>
     <header className={`site-header ${stuck ? "is-stuck" : ""} ${open ? "is-open" : ""}`}>
       <div className="container header-inner">
-        <Link href={home} className="header-brand" aria-label={`${t.nav.home} — Jeep Agency`}>
-          <BrandMark />
+        <Link href={home} className="header-brand" aria-label={`${t.nav.home} — ${site.brand[locale]}`}>
+          {/* Shop logo: replace public/logo.svg to change it everywhere. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo.svg" alt={`${site.brand.en} — ${site.brand.ar}`} width={62} height={62} className="brand-logo" />
         </Link>
 
         <nav className="desktop-nav" aria-label={t.nav.home}>

@@ -20,16 +20,16 @@ export const copy = {
       model: "الموديل",
       year: "السنة",
       placeholderWhatsapp: "رقم الواتساب ده مؤقت للتجربة. استبدله بالرقم الحقيقي قبل النشر.",
-      demoCatalogue: "الكتالوج ده تجريبي: أرقام القطع والتوافق أمثلة، هتتبدل بمخزون المحل الحقيقي.",
+      demoCatalogue: "الكتالوج ده تجريبي: الأسعار وأرقام القطع والتوافق أمثلة، هتتبدل بمخزون المحل الحقيقي.",
     },
     hero: {
-      kicker: "قطع غيار جيب أصلية و OEM — مصر",
+      kicker: "لأستيراد وتجارة قطع غيار السيارات — مصر",
       lines: ["كل قطعة.", "لكل جيب."],
       years: "من 2006 لحد النهارده",
-      lede: "من المحرك للفرامل، ومن الفلاتر للإكسسوارات. قطع غيار جيب لكل الموديلات من 2006 لحد أحدث موديل، مع مساعدة في اختيار القطعة المناسبة.",
+      lede: "قطع غيار جيب لكل الموديلات من 2006 لحد النهارده، وكمان قطع دودج ورام (تشكيلة جزئية). ابعتلنا القطعة أو رقمها وإحنا نساعدك تختار المناسب.",
       primary: "دوّر على قطعتك",
       secondary: "اسألنا على واتساب",
-      badgeTop: "أصلية و OEM",
+      badgeTop: "من 2006 حتى اليوم",
       badgeBottom: "نساعدك تختار القطعة الصح",
       scroll: "انزل لاكتشاف المزيد",
       imageAlt: "جيب رانجلر داكن في استوديو",
@@ -44,10 +44,12 @@ export const copy = {
     models: {
       kicker: "اختار عربيتك",
       title: "موديلك إيه؟",
-      body: "اختار الموديل وابدأ من الكتالوج. كل القطع بتتأكد حسب السنة والمحرك قبل الطلب.",
+      body: "اختار الموديل وابدأ من الكتالوج. كل القطع بتتأكد حسب السنة والمحرك قبل الطلب. دودج ورام متاح منهم تشكيلة جزئية.",
       cta: "شوف قطع {model}",
       ctaOnRequest: "اسأل عن التوفر",
       onRequest: "بالطلب",
+      partial: "تشكيلة جزئية",
+      partialNote: "قطع دودج ورام تشكيلة جزئية، مش كل قطع الموديل.",
       inCatalogue: "في الكتالوج",
     },
     categories: {
@@ -91,17 +93,17 @@ export const copy = {
       cta: "شوف كل القطع",
     },
     why: {
-      kicker: "ليه جيب إيجنسي",
+      kicker: "ليه وكالة الجيب",
       title: "قطع بتظبط. وناس فاهمة الجيب.",
       body: "إحنا مش بنبيع قطع وخلاص. بنتأكد إن القطعة صح لعربيتك قبل ما تدفع.",
       features: [
         {
-          title: "أصلية و OEM",
-          body: "قطع أصلية و OEM حسب طلبك. بنوضحلك الفرق قبل ما تختار.",
+          title: "قطع جيب من 2006 حتى اليوم",
+          body: "من الرانجلر للكومباس. وبنوفر كمان قطع دودج ورام (تشكيلة جزئية).",
         },
         {
-          title: "توصيل سريع في مصر",
-          body: "توصيل لكل محافظات مصر. التكلفة والمدة بنأكدها معاك على واتساب.",
+          title: "توصيل لكل مصر وشحن للخارج",
+          body: "توصيل لكل محافظات مصر. الشحن للخارج بنرتبه معاك على واتساب.",
         },
         {
           title: "مساعدة في اختيار القطعة",
@@ -118,7 +120,7 @@ export const copy = {
     how: {
       kicker: "طريقة الطلب",
       title: "ثلاث خطوات. والباقي علينا.",
-      body: "مفيش دفع أونلاين ومفيش تعقيد. ابعت التفاصيل وإحنا نكمل معاك على واتساب.",
+      body: "ابعت التفاصيل على واتساب أو من الفورم. الدفع عبر إنستاباي أو المحافظ الإلكترونية زي فودافون كاش بعد تأكيد الطلب. مفيش دفع بالكارت.",
       steps: [
         {
           title: "ابعت التفاصيل",
@@ -130,7 +132,7 @@ export const copy = {
         },
         {
           title: "التوصيل أو الاستلام",
-          body: "نتفق على التوصيل لكل محافظات مصر أو الاستلام من المحل. التكلفة والمدة بنأكدهم الأول.",
+          body: "توصيل لكل محافظات مصر، أو شحن للخارج بنرتبه معاك على واتساب، أو استلام من المحل في ٦ أكتوبر. التكلفة والمدة بنأكدهم الأول.",
         },
       ],
       cta: "ابدأ استفسارك",
@@ -146,6 +148,13 @@ export const copy = {
       addressLabel: "العنوان",
       hoursLabel: "المواعيد",
       whatsappLabel: "واتساب",
+      ownerLabel: "المالك",
+      paymentLabel: "الدفع",
+      deliveryLabel: "التوصيل",
+      openNow: "مفتوح الآن — لحد 9:00 مساءً",
+      closedOpens: "مغلق الآن — يفتح {day} الساعة 10:00 صباحًا",
+      mapTitle: "موقع المحل على الخريطة",
+      mapFrameTitle: "خريطة موقع وكالة الجيب",
       placeholderTitle: "رقم الواتساب لسه مؤقت",
       placeholderBody: "ده رقم تجريبي عشان تجرب الموقع. استبدله برقم المحل الحقيقي في ملف data/site.json.",
       mapCta: "افتح الموقع على الخريطة",
@@ -155,7 +164,7 @@ export const copy = {
       namePh: "اسمك",
       phone: "رقم التليفون أو واتساب",
       phonePh: "01xxxxxxxxx",
-      model: "موديل الجيب",
+      model: "الموديل",
       modelPh: "اختار الموديل",
       year: "سنة الصنع",
       yearPh: "اختار السنة",
@@ -179,7 +188,7 @@ export const copy = {
       successPhoto: "لو اخترت صورة، ارفقها في شات واتساب من جهازك.",
       successAgain: "عدّل الطلب",
       openWhatsApp: "افتح واتساب تاني",
-      privacy: "مفيش دفع أونلاين ومفيش رفع للبيانات. الفورم بس بيجهّز رسالة واتساب.",
+      privacy: "مفيش دفع بالكارت. الطلب والدفع (إنستاباي أو محافظ إلكترونية زي فودافون كاش) بيتم الاتفاق عليهم على واتساب. الفورم بس بيجهّز رسالة واتساب، ومفيش رفع للبيانات.",
       whatsappNotOpened: "لو واتساب مفتحش تلقائيًا، اضغط على الزر ده.",
     },
     parts: {
@@ -219,7 +228,7 @@ export const copy = {
     request: {
       kicker: "طلب أو استفسار",
       title: "ابعتلنا القطعة اللي محتاجها.",
-      body: "املأ الفورم وهنجهزلك رسالة واتساب بكل التفاصيل. مش محتاج تحويل بنكي ولا دفع أونلاين.",
+      body: "املأ الفورم وهنجهزلك رسالة واتساب بكل التفاصيل. الدفع عبر إنستاباي أو المحافظ الإلكترونية زي فودافون كاش بعد تأكيد الطلب. مفيش دفع بالكارت.",
       tips: [
         "اكتب بيانات العربية والقطعة المطلوبة.",
         "جهّز الرسالة وافتح واتساب.",
@@ -229,11 +238,11 @@ export const copy = {
       helpBody: "صف المشكلة أو ابعت صورة، وإحنا نساعدك نحدد القطعة المناسبة.",
     },
     footer: {
-      blurb: "قطع غيار جيب أصلية و OEM لموديلات 2006 لحد النهارده. توصيل لكل محافظات مصر.",
+      blurb: "وكالة الجيب لأستيراد وتجارة قطع غيار السيارات. قطع غيار جيب من 2006 حتى اليوم، وتشكيلة جزئية من قطع دودج ورام. توصيل لكل مصر وشحن للخارج عبر واتساب.",
       explore: "روابط سريعة",
       categoriesTitle: "أقسام",
       contactTitle: "تواصل",
-      rights: "© {year} Jeep Agency. جميع الحقوق محفوظة.",
+      rights: "© {year} Jeep Agency — وكالة الجيب. جميع الحقوق محفوظة.",
       credits: "حقوق الصور",
       demoTitle: "ملاحظة النسخة التجريبية",
       demoBody: "رقم الواتساب والكتالوج حاليًا أمثلة قابلة للتعديل في ملفات data/.",
@@ -255,9 +264,9 @@ export const copy = {
     },
     meta: {
       partsTitle: "كتالوج قطع غيار جيب",
-      partsDescription: "ابحث في كتالوج قطع غيار جيب بالموديل والسنة والقسم. تيل فرامل، فلاتر، مساعدين، كشافات، وقطع تانية كثيرة مع طلب مباشر على واتساب.",
+      partsDescription: "ابحث في كتالوج قطع غيار جيب من 2006 حتى اليوم بالموديل والسنة والقسم. اسأل عن أي قطعة على واتساب، والأسعار وأرقام القطع الحالية أمثلة تجريبية.",
       requestTitle: "اطلب قطعة جيب",
-      requestDescription: "ابعت بيانات القطعة والموديل والسنة، وجهّز رسالة واتساب مباشرة. تقدر كمان تضيف صورة للقطعة أو رقم الشاسيه.",
+      requestDescription: "ابعت بيانات القطعة والموديل والسنة، وجهّز رسالة واتساب مباشرة. الدفع عبر إنستاباي أو المحافظ الإلكترونية زي فودافون كاش بعد تأكيد الطلب.",
     },
   },
   en: {
@@ -281,16 +290,16 @@ export const copy = {
       model: "Model",
       year: "Year",
       placeholderWhatsapp: "This WhatsApp number is a temporary placeholder. Replace it with the real number before launch.",
-      demoCatalogue: "This catalogue is a demo. Part numbers and fitment are examples until the store's real stock list is added.",
+      demoCatalogue: "This catalogue is a demo. Prices, part numbers and fitment are examples until the store's real stock list is added.",
     },
     hero: {
-      kicker: "Genuine & OEM Jeep parts — Egypt",
+      kicker: "Import & trade of car spare parts — Egypt",
       lines: ["Every part", "for every Jeep."],
       years: "2006 to today",
-      lede: "From engines to brakes, filters to accessories. Jeep spare parts for every model from 2006 to today, with real help choosing the right one.",
+      lede: "Jeep spare parts for every model from 2006 to today, plus some Dodge and RAM parts (partial range). Send us the part or its number and we will help you choose the right one.",
       primary: "Find your part",
       secondary: "Ask us on WhatsApp",
-      badgeTop: "Genuine & OEM",
+      badgeTop: "2006 to today",
       badgeBottom: "Fitment help on WhatsApp",
       scroll: "Scroll to explore",
       imageAlt: "A dark Jeep Wrangler in a studio setting",
@@ -305,10 +314,12 @@ export const copy = {
     models: {
       kicker: "Pick your Jeep",
       title: "What do you drive?",
-      body: "Choose your model and start from the catalogue. Every part is confirmed by year and engine before you order.",
+      body: "Choose your model and start from the catalogue. Every part is confirmed by year and engine before you order. Dodge and RAM are a partial range.",
       cta: "See {model} parts",
       ctaOnRequest: "Ask about availability",
       onRequest: "On request",
+      partial: "Partial range",
+      partialNote: "Dodge and RAM parts are a partial range, not the full line.",
       inCatalogue: "in the catalogue",
     },
     categories: {
@@ -357,12 +368,12 @@ export const copy = {
       body: "We do more than sell parts. We check that the part is right for your Jeep before you pay.",
       features: [
         {
-          title: "Genuine & OEM parts",
-          body: "Genuine and OEM parts on request. We explain the difference before you choose.",
+          title: "Jeep parts from 2006 to today",
+          body: "From Wrangler to Compass. We also stock some Dodge and RAM parts (partial range).",
         },
         {
-          title: "Fast delivery across Egypt",
-          body: "Delivery across Egypt. Cost and time are confirmed with you on WhatsApp.",
+          title: "Delivery across Egypt & shipping abroad",
+          body: "Delivery across Egypt. Shipping abroad is arranged with you on WhatsApp.",
         },
         {
           title: "Fitment help on WhatsApp",
@@ -379,7 +390,7 @@ export const copy = {
     how: {
       kicker: "How to order",
       title: "Three steps. We handle the rest.",
-      body: "No online payment and no complicated checkout. Send the details and we continue with you on WhatsApp.",
+      body: "Send the details on WhatsApp or through the form. Pay by InstaPay or a mobile wallet such as Vodafone Cash after we confirm the order. No card payment.",
       steps: [
         {
           title: "Send the details",
@@ -391,7 +402,7 @@ export const copy = {
         },
         {
           title: "Delivery or pickup",
-          body: "Agree on delivery across Egypt or pick up from the store. Cost and time are confirmed first.",
+          body: "Delivery across Egypt, shipping abroad arranged with you on WhatsApp, or pickup from the store in 6th of October. Cost and time are confirmed first.",
         },
       ],
       cta: "Start your enquiry",
@@ -407,6 +418,13 @@ export const copy = {
       addressLabel: "Address",
       hoursLabel: "Hours",
       whatsappLabel: "WhatsApp",
+      ownerLabel: "Owner",
+      paymentLabel: "Payment",
+      deliveryLabel: "Delivery",
+      openNow: "Open now — until 9:00 PM",
+      closedOpens: "Closed now — opens {day} at 10:00 AM",
+      mapTitle: "Store location on the map",
+      mapFrameTitle: "Map of Jeep Agency location",
       placeholderTitle: "This WhatsApp number is temporary",
       placeholderBody: "It is a demo number so you can try the site. Replace it with the store's real number in data/site.json.",
       mapCta: "Open location on the map",
@@ -416,7 +434,7 @@ export const copy = {
       namePh: "Your name",
       phone: "Phone or WhatsApp number",
       phonePh: "01xxxxxxxxx",
-      model: "Jeep model",
+      model: "Car model",
       modelPh: "Choose a model",
       year: "Model year",
       yearPh: "Choose a year",
@@ -440,7 +458,7 @@ export const copy = {
       successPhoto: "If you chose a photo, attach it in the WhatsApp chat from your device.",
       successAgain: "Edit request",
       openWhatsApp: "Open WhatsApp again",
-      privacy: "No online payment and no data upload. This form only prepares a WhatsApp message.",
+      privacy: "No card payment. Orders and payment (InstaPay or mobile wallets such as Vodafone Cash) are agreed on WhatsApp. This form only prepares a WhatsApp message and uploads no data.",
       whatsappNotOpened: "If WhatsApp did not open by itself, use this button.",
     },
     parts: {
@@ -480,7 +498,7 @@ export const copy = {
     request: {
       kicker: "Request or enquiry",
       title: "Send us the part you need.",
-      body: "Fill the form and we will prepare a WhatsApp message with your details. No bank transfer and no online payment.",
+      body: "Fill the form and we will prepare a WhatsApp message with your details. Pay by InstaPay or a mobile wallet such as Vodafone Cash after we confirm the order. No card payment.",
       tips: [
         "Add your Jeep details and the part you need.",
         "Prepare the message and open WhatsApp.",
@@ -490,11 +508,11 @@ export const copy = {
       helpBody: "Describe the problem or send a photo, and we will help you find the right part.",
     },
     footer: {
-      blurb: "Genuine and OEM Jeep spare parts for 2006 to today's models. Delivery across Egypt.",
+      blurb: "Jeep Agency imports and trades car spare parts. Jeep parts from 2006 to today, plus a partial range of Dodge and RAM parts. Delivery across Egypt and shipping abroad arranged on WhatsApp.",
       explore: "Quick links",
       categoriesTitle: "Categories",
       contactTitle: "Contact",
-      rights: "© {year} Jeep Agency. All rights reserved.",
+      rights: "© {year} Jeep Agency — وكالة الجيب. All rights reserved.",
       credits: "Image credits",
       demoTitle: "Demo version note",
       demoBody: "The WhatsApp number and catalogue are examples for now. Edit them in the data/ files.",
@@ -516,9 +534,9 @@ export const copy = {
     },
     meta: {
       partsTitle: "Jeep spare parts catalogue",
-      partsDescription: "Search the Jeep spare parts catalogue by model, year and category. Brake pads, filters, shocks, lights and more, with direct WhatsApp enquiries.",
+      partsDescription: "Search Jeep spare parts from 2006 to today by model, year and category. Ask about any part on WhatsApp. Current prices and part numbers are demo examples.",
       requestTitle: "Request a Jeep part",
-      requestDescription: "Send your part, model and year, and prepare a WhatsApp message right away. You can also add a photo of the part or VIN.",
+      requestDescription: "Send your part, model and year, and prepare a WhatsApp message right away. Pay by InstaPay or a mobile wallet such as Vodafone Cash after we confirm the order.",
     },
   },
 } as const;

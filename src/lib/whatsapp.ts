@@ -9,8 +9,8 @@ export function waUrl(message: string): string {
 
 export function waGeneralMessage(locale: Locale): string {
   return locale === "ar"
-    ? `مرحبًا ${site.brand.ar}، محتاج مساعدة في قطعة غيار لجيب. ممكن تساعدوني؟`
-    : `Hello ${site.brand.en}, I need help finding a part for my Jeep. Can you help?`;
+    ? `مرحبًا ${site.brand.ar}، محتاج مساعدة في قطعة غيار. ممكن تساعدوني؟`
+    : `Hello ${site.brand.en}, I need help finding a part. Can you help?`;
 }
 
 export function waPartMessage(
@@ -47,9 +47,9 @@ export function waModelMessage(modelId: string, year: string, locale: Locale): s
   const model = getModel(modelId);
   const modelName = model ? pick(model.name, locale) : modelId;
   if (locale === "ar") {
-    return `مرحبًا ${site.brand.ar}، عندي جيب ${modelName} موديل ${year || "غير محدد"} ومحتاج أسأل عن قطع غيار.`;
+    return `مرحبًا ${site.brand.ar}، عندي ${modelName} موديل ${year || "غير محدد"} ومحتاج أسأل عن قطع غيار.`;
   }
-  return `Hello ${site.brand.en}, I have a Jeep ${modelName} ${year || "(year not selected)"} and I need to ask about spare parts.`;
+  return `Hello ${site.brand.en}, I have a ${modelName} ${year || "(year not selected)"} and I need to ask about spare parts.`;
 }
 
 export interface EnquiryData {

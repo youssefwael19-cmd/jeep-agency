@@ -69,9 +69,8 @@ export default function CategoriesSection({ locale }: { locale: Locale }) {
               className="cat-tile-link cat-tile-link--ask"
             >
               <span className="cat-ask-mark" aria-hidden="true">
-                <span className="brand-mark">
-                  <i /><i /><i /><i /><i /><i /><i />
-                </span>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/logo.svg" alt="" width={54} height={54} />
               </span>
               <span className="cat-ask-copy">
                 <strong>{t.categories.askTitle}</strong>

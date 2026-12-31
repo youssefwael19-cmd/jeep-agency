@@ -3,7 +3,8 @@ import { site } from "@/lib/data";
 import type { Locale } from "@/lib/types";
 import { waGeneralMessage, waUrl } from "@/lib/whatsapp";
 import EnquiryForm from "./EnquiryForm";
-import { ArrowUpRight, ClockIcon, MapPinIcon, WhatsAppIcon } from "./Icons";
+import OpenNow from "./OpenNow";
+import { ArrowUpRight, CheckIcon, ClockIcon, MapPinIcon, WhatsAppIcon } from "./Icons";
 import Reveal from "./Reveal";
 
 export default function ContactSection({ locale }: { locale: Locale }) {
@@ -20,6 +21,10 @@ export default function ContactSection({ locale }: { locale: Locale }) {
             </p>
             <h2 className="section-title">{t.contact.title}</h2>
             <p className="section-lede why-lede">{t.contact.body}</p>
+            <p className="contact-owner">
+              <small>{t.contact.ownerLabel}</small>
+              <strong>{site.owner[locale]}</strong>
+            </p>
           </Reveal>
 
           <Reveal className="contact-cards" delay={90}>
@@ -65,8 +70,37 @@ export default function ContactSection({ locale }: { locale: Locale }) {
                 <div>
                   <small>{t.contact.hoursLabel}</small>
                   <p>{site.hours[locale]}</p>
+                  <OpenNow locale={locale} />
                 </div>
               </div>
+              <div className="contact-info">
+                <span className="contact-info-icon" aria-hidden="true">
+                  <WhatsAppIcon />
+                </span>
+                <div>
+                  <small>{t.contact.deliveryLabel}</small>
+                  <p>{site.deliveryNote[locale]}</p>
+                </div>
+              </div>
+              <div className="contact-info">
+                <span className="contact-info-icon" aria-hidden="true">
+                  <CheckIcon />
+                </span>
+                <div>
+                  <small>{t.contact.paymentLabel}</small>
+                  <p>{site.payment[locale]}</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="contact-map">
+              <iframe
+                title={t.contact.mapFrameTitle}
+                src={`https://www.google.com/maps?q=${encodeURIComponent(site.mapEmbedQuery)}&z=16&output=embed`}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
             </div>
 
             {site.whatsappIsPlaceholder && (
@@ -86,9 +120,8 @@ export default function ContactSection({ locale }: { locale: Locale }) {
             <div className="form-card-head">
               <h3>{t.contact.formTitle}</h3>
               <span className="form-card-mark" aria-hidden="true">
-                <span className="brand-mark">
-                  <i /><i /><i /><i /><i /><i /><i />
-                </span>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/logo.svg" alt="" width={38} height={38} />
               </span>
             </div>
             <EnquiryForm locale={locale} />
