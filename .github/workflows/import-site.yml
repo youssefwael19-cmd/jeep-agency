@@ -1,0 +1,28 @@
+name: Import site files
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-site.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and unpack project files
+        run: |
+          curl -fsSL "https://tmpfiles.org/dl/w7eIw6EyZnPH/jeep-site.tar.gz" -o /tmp/site.tar.gz
+          tar -xzf /tmp/site.tar.gz -C .
+      - name: Commit and push all files
+        run: |
+          rm -f .github/workflows/import-site.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add complete Jeep Agency website (Next.js 16, bilingual AR/EN)"
+          git push origin HEAD:main
